@@ -1,8 +1,11 @@
-node_modules/
-build/
-dist/
-coverage/
+# Sensitive data
+.env
+.env.*
+data/*.log
+
+# Archives
+*.zip
+
+# System files
 .DS_Store
-*.log
-.env*
-!.env.example
+Thumbs.db
