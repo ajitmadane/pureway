@@ -1,8 +1,8 @@
 * text=auto
 
-*.php text eol=lf
-*.css text eol=lf
-*.js text eol=lf
+*.php text eol=lf linguist-language=PHP
+*.css text eol=lf linguist-language=CSS
+*.js text eol=lf linguist-language=JavaScript
 *.txt text eol=lf
 
 *.pdf binary
