@@ -1,290 +1,155 @@
 <div align="center">
 
+<img src="assets/img/logo.jpg" width="150" alt="PureWay Logo">
 
+# 🌿 PureWay
 
-<img src="assets/img/logo.jpg" width="120" alt="PureWay Logo">
+### Natural Goodness, Purely Preserved
 
+Dehydrated Fruits • Vegetables • Spices • Herbal Products
 
+[![Live Website](https://img.shields.io/badge/Visit_Live_Website-28A745?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pureway.infinityfree.io/)
 
-\# 🌿 PureWay
-
-
-
-\### Natural Goodness, Purely Preserved
-
-
-
-Dehydrated Fruits, Vegetables, Spices \& Herbal Products
-
-
-
-\[!\[Live Website](https://img.shields.io/badge/Live\_Website-Visit\_PureWay-green?style=for-the-badge)](https://pureway.infinityfree.io/)
-
-\[!\[PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=for-the-badge\&logo=php\&logoColor=white)](https://www.php.net/)
-
-\[!\[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)]()
-
-\[!\[CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)]()
-
-\[!\[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)]()
-
-
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![InfinityFree](https://img.shields.io/badge/Hosting-InfinityFree-blue?style=for-the-badge)
 
 </div>
 
+---
 
+## 🌱 About PureWay
 
-\---
+PureWay is a business website showcasing dehydrated food products, vegetable powders, fruit powders, spices and herbal products.
 
+The website provides a digital product catalogue, quotation enquiries and WhatsApp integration for business customers.
 
+## 🖼️ Product Showcase
 
-\## 🌱 About PureWay
+### 🍎 Fruit Powders
 
+| Amla | Banana | Chikoo | Orange |
+|---|---|---|---|
+| <img src="assets/img/amla-powder.jpg" width="160"> | <img src="assets/img/banana-powder.jpg" width="160"> | <img src="assets/img/chikoo-powder.jpg" width="160"> | <img src="assets/img/orange-powder.jpg" width="160"> |
 
+### 🥕 Vegetable Powders
 
-PureWay is a business website for natural dehydrated fruits,
+| Beetroot | Carrot | Spinach | Tomato |
+|---|---|---|---|
+| <img src="assets/img/beetroot-powder.jpg" width="160"> | <img src="assets/img/carrot-powder.jpg" width="160"> | <img src="assets/img/spinach-powder.jpg" width="160"> | <img src="assets/img/tomato-powder.jpg" width="160"> |
 
-vegetables, spices, herbal powders and other food products.
+| Onion | ABC Powder |
+|---|---|
+| <img src="assets/img/onion-powder.jpg" width="160"> | <img src="assets/img/abc-powder.jpg" width="160"> |
 
+### 🌶️ Spices & Masala
 
+| Turmeric | Red Chilli | Dhaniya | Kanda Lasun |
+|---|---|---|---|
+| <img src="assets/img/turmeric-powder.jpg" width="160"> | <img src="assets/img/red-chilli-powder.jpg" width="160"> | <img src="assets/img/dhaniya-powder.jpg" width="160"> | <img src="assets/img/kanda-lasun-masala.jpg" width="160"> |
 
-Based in Baramati, Pune, Maharashtra, PureWay offers bulk
+| Coriander Leaves |
+|---|
+| <img src="assets/img/coriander-leaves-powder.jpg" width="160"> |
 
-supply, white-label packaging and custom processing.
+### 🌿 Herbal Powders
 
+| Moringa | Neem | Tulsi | Lemon Grass |
+|---|---|---|---|
+| <img src="assets/img/moringa-powder.jpg" width="160"> | <img src="assets/img/neem-powder.jpg" width="160"> | <img src="assets/img/tulsi-powder.jpg" width="160"> | <img src="assets/img/lemon-grass-powder.jpg" width="160"> |
 
+### 🌸 Dehydrated Products
 
-\## 🖼️ Product Showcase
+| Orange Slices | Rose Petals | Rose Petals Powder |
+|---|---|---|
+| <img src="assets/img/dehydrated-orange-slices.jpg" width="160"> | <img src="assets/img/dehydrated-rose-petals.jpg" width="160"> | <img src="assets/img/rose-petals-powder.jpg" width="160"> |
 
+---
 
+## ✨ Website Features
 
-| Turmeric Powder | Beetroot Powder | Moringa Powder |
+- 📱 Responsive website design
+- 🌐 English and Marathi language support
+- 🛍️ Product catalogue with images
+- 🔍 Product category filtering
+- 📝 Quotation enquiry form
+- 💬 WhatsApp integration
+- 📄 Downloadable PDF catalogue
+- 📸 Instagram integration
+- 📍 Google Maps integration
+- ⚙️ PHP backend
+- 🔒 CSRF protection
 
-|:---:|:---:|:---:|
-
-| <img src="assets/img/turmeric-powder.jpg" width="200"> | <img src="assets/img/beetroot-powder.jpg" width="200"> | <img src="assets/img/moringa-powder.jpg" width="200"> |
-
-
-
-\## 📦 Product Categories
-
-
-
-\- 🌶️ Spices \& Masala
-
-\- 🥕 Vegetable Powders
-
-\- 🍊 Fruit Powders
-
-\- 🌿 Herbal \& Floral Products
-
-\- 🌸 Dehydrated Slices \& Petals
-
-
-
-\## ✨ Website Features
-
-
-
-\- Responsive website design
-
-\- English and Marathi language support
-
-\- 22 products with product images
-
-\- Product category filtering
-
-\- Interactive quotation form
-
-\- WhatsApp quotation integration
-
-\- Downloadable product catalogue
-
-\- Instagram integration
-
-\- Google Maps location
-
-\- PHP-based backend
-
-\- CSRF protection
-
-\- Quote request logging
-
-
-
-\## 🛠️ Technology Stack
-
-
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
-
 |---|---|
-
 | PHP | Backend development |
-
 | HTML5 | Website structure |
-
 | CSS3 | Styling and responsive design |
-
 | JavaScript | Interactive functionality |
-
 | SVG | Icons and graphics |
-
 | Git | Version control |
-
 | GitHub | Source code hosting |
+| InfinityFree | Web hosting |
 
-| InfinityFree | Website deployment |
-
-
-
-\## 📁 Project Structure
-
-
+## 📁 Project Structure
 
 ```text
-
 pureway/
-
 ├── assets/
-
 │   ├── css/
-
 │   ├── js/
-
-│   ├── img/
-
-│   └── PureWay-Product-Catalogue.pdf
-
+│   └── img/
 ├── includes/
-
-│   ├── config.php
-
-│   ├── header.php
-
-│   ├── footer.php
-
-│   ├── lang.php
-
-│   └── products.php
-
 ├── data/
-
-│   └── .htaccess
-
 ├── index.php
-
 ├── quote.php
-
 ├── download-catalog.php
-
 ├── .gitignore
-
 ├── .gitattributes
-
 └── README.md
-
 ```
 
+## 🚀 Live Deployment
 
+🌐 [Visit PureWay Website](https://pureway.infinityfree.io/)
 
-\## 🚀 Live Deployment
+## 💻 Local Development
 
+### Requirements
 
+- PHP
+- Git
+- Web browser
 
-🌐 \[Visit PureWay Website](https://pureway.infinityfree.io/)
-
-
-
-\## 💻 Run Locally
-
-
-
-Requirements: PHP 8.1 or higher.
-
-
-
-Clone the repository:
-
-
+### Clone the Repository
 
 ```bash
-
 git clone https://github.com/ajitmadane/pureway.git
-
 cd pureway
-
 ```
 
-
-
-Start the PHP server:
-
-
+### Start the PHP Server
 
 ```bash
-
 php -S localhost:8000
-
 ```
 
+Open http://localhost:8000
 
+## 👨‍💻 Developer
 
-Open:
+[Ajit Madane](https://github.com/ajitmadane)
 
-
-
-http://localhost:8000
-
-
-
-\## ⚙️ Configuration
-
-
-
-\- Business settings: `includes/config.php`
-
-\- Product information: `includes/products.php`
-
-\- Language translations: `includes/lang.php`
-
-\- Website styling: `assets/css/style.css`
-
-
-
-\## 📞 Business Contact
-
-
-
-\- 📍 Baramati, Pune, Maharashtra, India
-
-\- 📱 WhatsApp quotation available through the website
-
-\- 📸 \[PureWay Instagram](https://www.instagram.com/pureway\_organics/)
-
-
-
-\## 👨‍💻 Developer
-
-
-
-Developed and maintained by
-
-\[Ajit Madane](https://github.com/ajitmadane).
-
-
-
-\---
-
-
+---
 
 <div align="center">
 
+🌿 **PureWay — Natural Goodness, Purely Preserved**
 
-
-🌿 \*\*PureWay — Natural Goodness, Purely Preserved\*\*
-
-
+⭐ If you like this project, give it a star!
 
 </div>
-
